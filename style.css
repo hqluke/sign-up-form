@@ -1,0 +1,119 @@
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+    min-width: 100vw;
+    overflow: hidden;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.topDiv{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.horizontalDiv{
+    display: flex;
+    min-width: 100vw;
+    gap: 10rem;
+}
+
+.side1{
+    position:relative;
+    display: flex;
+    max-width: 36vw;
+    
+}
+
+img{
+    position:relative;
+    right: 17rem;
+    flex-basis: 100%;
+    max-height: 100vw;
+    transform: rotate(-90deg);
+}
+
+.side2{
+    position:relative;
+    display: flex;
+    background-color:red;
+    flex-direction: column;
+    justify-content: space-evenly;
+    min-width: 60vw;
+}
+
+.info-1{
+    display: flex;
+    font-size: 2rem;
+    font-weight: 500;
+    max-width: 78%;
+}
+
+.form{
+    display: flex;
+    max-width: 78%;
+}
+fieldset{
+        border: none;
+        max-width: 78%;
+}
+
+.top,.middle,.bottom{
+    display: flex;
+    gap: 20%;
+}
+
+.fnameDiv, .lnameDiv, .emailDiv, .phoneDiv, .passwordDiv, .confirmDiv{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: .5rem;
+    margin-bottom: .5rem;
+}
+
+input{
+    width: 20rem;
+    height: 2rem;
+    font-size: 1.5rem;
+}
+
+label{
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    font-family: monospace;
+}
+
+p{
+    margin-left: 1rem;
+}
+
+button{
+    width: 20rem;
+    height: 4rem;
+    color: white;
+    font-size: 1.4rem;
+    border-radius: .5rem;
+    border-style: groove;
+    background-color: green;
+    margin-left: 1rem;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 800;
+}
+
+.info-2{
+    margin-top: 4rem;
+    font-size: 1.4rem;
+}
+
+.info-2 p{
+    margin-top: 2rem;
+}
+
+
+
+
+
