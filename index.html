@@ -11,55 +11,61 @@
 <div class="topDiv">
     <div class="horizontalDiv">
         <div class="side1">
-            <img src="images/crookHQ_death.webp" alt="Photo I made in blender :D">
+            <img src="images/crookHQ_death.png" alt="Photo I made in blender :D">
         </div>
         <div class="side2">
-            <div class="info-1">
-                <p> This is not a real online service! You know you need something like this in your life to help you relize your deepest dreams.
-                     Sign up now to get started. <br><br> You <em>know</em> you want to.
-                     <br><br><br>Let's do this!
-                </p>
-            </div>
-            <div class="form">
-                <form action="#" method="post">
-                    <fieldset>
-                        <div class="top">
-                            <div class="fnameDiv">
-                                <label for="first_name">First Name</label>
-                                <input type="text" id="first_name" name="first_name">
-                            </div>
-                            <div class="lnameDiv">
-                                <label for="last_name">Last Name</label>
-                                <input type="text" id="last_name" name="last_name">
-                            </div>
-                        </div>
-                        <div class="middle">
-                            <div class="emailDiv"div">
-                                <label for="email">Email</label>
-                                <input type="text" id="email" name="email">
-                            </div>
+            <div class="side2-contents">
+                <div class="info-1">
+                    <p> This is not a real online service! You know you need something like this in your life to help you realize your deepest dreams.
+                        Sign up now to get started. <br><br> You <em>know</em> you want to.
+                        
+                    </p>
+                </div>
+                <div class="form">
+                    <div class="form-content">
+                        <p>Let's do this!</p>
+                        <form action="#" method="get">
+                            <fieldset>
+                                <div class="top">
+                                    <div class="fnameDiv">
+                                        <label for="first_name">First Name</label>
+                                        <input type="text" id="first_name" name="first_name" required>
+                                    </div>
+                                    <div class="lnameDiv">
+                                        <label for="last_name">Last Name</label>
+                                        <input type="text" id="last_name" name="last_name" required>
+                                    </div>
+                                </div>
+                                <div class="middle">
+                                    <div class="emailDiv"div">
+                                        <label for="email">Email</label>
+                                        <input type="email" id="email" name="email" required>
+                                    </div>
 
-                            <div class="phoneDiv">
-                                <label for="phone_number">Phone Number</label>
-                                <input type="text" id="phone_number" name="phone_number">
-                            </div>    
+                                    <div class="phoneDiv">
+                                        <label for="phone_number">Phone Number</label>
+                                        <input type="tel" id="phone_number" name="phone_number" required pattern="[0-9]{3}[0-9]{3}[0-9]{4}" placeholder="123-456-7890" maxlength="10">
+                                    </div>    
+                                </div>
+                                <div class="bottom">
+                                    <div class="passwordDiv">
+                                        <label for="password">Password</label>
+                                        <input type="password" id="password" name="password" required minlength="6">
+                                    </div>
+                                    <div class="confirmDiv">
+                                        <label for="confirm_password">Confirm Password</label>
+                                        <input type="password" id="confirm_password" name="confirm_password" required minlength="6">
+                                    </div>
+                                </div>
+                            </fieldset>
                         </div>
-                         <div class="bottom">
-                            <div class="passwordDiv">
-                                <label for="password">Password</label>
-                                <input type="text" id="password" name="password">
-                            </div>
-                            <div class="confirmDiv">
-                                <label for="confirm_password">Confirm Password</label>
-                                <input type="text" id="confirm_password" name="confirm_password">
-                            </div>
-                        </div>
-                    </fieldset>
-                </form>
-            </div>
-            <div class="info-2">
-                <button type="submit">Create Account</button>
-                <p>Already have an account? <a href="https://google.com">Log in</a></p>
+                    <div class="info-2">
+                    <button type="submit">Create Account</button>
+                    <p>Already have an account? <a href="https://google.com">Log in</a></p>
+                </div>
+                    </form>
+                </div>
+
             </div>
         </div>
     </div>
